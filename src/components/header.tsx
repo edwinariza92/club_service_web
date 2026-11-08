@@ -21,12 +21,16 @@ export function Header() {
       <div className="mx-auto flex max-w-[1200px] items-center justify-between gap-6 px-5 py-3 md:px-6">
         <Link href="/" className="flex items-center gap-3">
           <Image
-            src="/logo-club-service-transparente.png"
-            alt="Club Service"
-            width={160}
-            height={40}
+            src="/isotipo-original.png?v=20261107"
+            alt=""
+            width={952}
+            height={551}
             priority
+            className="h-10 w-auto"
           />
+          <span className="font-display text-lg font-bold tracking-tight text-navy">
+            Club Service
+          </span>
         </Link>
         <nav className="hidden items-center gap-8 lg:flex">
           {nav.map((item) => (

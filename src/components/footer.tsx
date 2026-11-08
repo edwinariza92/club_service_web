@@ -11,11 +11,15 @@ export function Footer() {
         <div className="lg:col-span-2">
           <Link href="/" className="flex items-center gap-3">
             <Image
-              src="/logo-club-service-transparente.png"
-              alt="Club Service"
-              width={170}
-              height={42}
+              src="/isotipo-original.png?v=20261107"
+              alt=""
+              width={952}
+              height={551}
+              className="h-9 w-auto"
             />
+            <span className="font-display text-lg font-bold tracking-tight text-navy">
+              Club Service
+            </span>
           </Link>
           <p className="mt-4 max-w-md text-sm leading-6 text-gris-600">
             Operación integral de Club Houses y conjuntos residenciales. Equipo en
