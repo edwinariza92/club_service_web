@@ -97,7 +97,7 @@ export default function Demo() {
 
             <article className="rounded-panel bg-gradient-to-br from-navy to-navy-950 p-6 text-white">
               <MonitorSmartphone className="h-6 w-6 text-sky" />
-              <h2 className="mt-3 text-xl font-semibold">
+              <h2 className="mt-3 text-xl font-semibold text-white">
                 Sin instalaciones ni compromisos
               </h2>
               <p className="mt-2 text-sm leading-6 text-white/80">

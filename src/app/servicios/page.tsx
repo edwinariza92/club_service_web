@@ -6,7 +6,7 @@ const items = [
   { icon: Waves, title: "Piscina", desc: "Limpieza, revisión química, señalización, aforo, botiquín y protocolos básicos." },
   { icon: Dumbbell, title: "Gimnasio", desc: "Orden, revisión de equipos, inventario, recordatorios de uso y control." },
   { icon: Sparkles, title: "Aseo y zonas comunes", desc: "Rutinas por área, insumos, control de calidad y seguimiento." },
-  { icon: Users, title: "Todería / apoyo", desc: "Apoyo a mudanzas, entrega de elementos, recorridos y soporte diario." },
+  { icon: Users, title: "Todería / apoyo", desc: "Revisión y mantenimiento de zonas comunes y pequeñas reparaciones locativas." },
   { icon: CalendarCheck, title: "Actividades recreativas", desc: "Programación, inscripción, coordinación y seguimiento." },
   { icon: Wrench, title: "Mantenimiento menor", desc: "Novedades, PQRS operativas, seguimiento a terceros y reporte a administración." },
 ];
