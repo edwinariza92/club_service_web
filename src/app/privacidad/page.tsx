@@ -27,7 +27,7 @@ export default function Privacidad() {
           <h2>Responsable del tratamiento</h2>
           <p>Club Service, en su calidad de responsable, trata los datos personales conforme a la Ley 1581 de 2012.</p>
           <h2>Finalidad</h2>
-          <p>Los datos se utilizan para responder solicitudes, cotizaciones, atención de PQRS y gestión comercial.</p>
+          <p>Los datos se utilizan para responder solicitudes, cotizaciones, atención de PQRS, gestión comercial y gestión de postulaciones y selección de personal.</p>
           <h2>Derechos</h2>
           <p>Usted tiene derecho a conocer, actualizar, rectificar y suprimir sus datos, o revocar la autorización.</p>
           <h2>Contacto</h2>

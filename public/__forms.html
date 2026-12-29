@@ -11,5 +11,28 @@
       <textarea name="mensaje"></textarea>
       <input type="text" name="bot-field" />
     </form>
+
+    <form name="trabaja-con-nosotros" method="POST" enctype="multipart/form-data" data-netlify="true" netlify-honeypot="bot-field" hidden>
+      <input type="hidden" name="form-name" value="trabaja-con-nosotros" />
+      <input type="text" name="nombre" />
+      <input type="email" name="correo" />
+      <input type="tel" name="whatsapp" />
+      <input type="text" name="ciudad" />
+      <select name="area">
+        <option value="Recepción y control de acceso"></option>
+        <option value="Piscina"></option>
+        <option value="Gimnasio"></option>
+        <option value="Aseo y zonas comunes"></option>
+        <option value="Todería y apoyo operativo"></option>
+        <option value="Actividades recreativas"></option>
+        <option value="Mantenimiento menor"></option>
+        <option value="Soporte administrativo"></option>
+        <option value="Otro"></option>
+      </select>
+      <input type="file" name="hoja_de_vida" />
+      <textarea name="mensaje"></textarea>
+      <input type="checkbox" name="autorizacion" value="si" />
+      <input type="text" name="bot-field" />
+    </form>
   </body>
 </html>

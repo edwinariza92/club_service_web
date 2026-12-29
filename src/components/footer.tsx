@@ -47,6 +47,11 @@ export function Footer() {
                 Tecnología
               </Link>
             </li>
+            <li>
+              <Link href="/trabaja-con-nosotros" className="hover:text-navy">
+                Trabaja con nosotros
+              </Link>
+            </li>
           </ul>
         </div>
         <div>

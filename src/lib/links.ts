@@ -5,7 +5,7 @@ export const APP_URL = (
 export const APP_LOGIN_URL = `${APP_URL}/login`;
 
 export const WHATSAPP_NUMERO = "573044525315";
-export const EMAIL_CONTACTO = "edwinariza17@gmail.com";
+export const EMAIL_CONTACTO = "adminclubservice@gmail.com";
 
 export const WHATSAPP_DEMO = `https://wa.me/${WHATSAPP_NUMERO}?text=${encodeURIComponent(
   "Hola, quiero solicitar una demo de la plataforma de reservas de Club Service."

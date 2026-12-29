@@ -10,6 +10,7 @@ const nav = [
   { href: "/servicios", label: "Servicios" },
   { href: "/tecnologia", label: "Tecnología" },
   { href: "/nosotros", label: "Nosotros" },
+  { href: "/trabaja-con-nosotros", label: "Trabaja con nosotros" },
   { href: "/contacto", label: "Contacto" },
 ];
 
